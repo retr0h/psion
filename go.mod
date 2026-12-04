@@ -22,7 +22,7 @@ require (
 	github.com/stretchr/testify v1.12.1
 	go.hein.dev/go-version v0.1.0
 	golang.org/x/term v0.48.0
-	k8s.io/apimachinery v0.37.2
+	k8s.io/apimachinery v0.37.3
 	sigs.k8s.io/yaml v1.6.0
 )
 

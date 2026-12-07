@@ -11,7 +11,7 @@ tool (
 )
 
 require (
-	github.com/charmbracelet/lipgloss v1.1.0
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/jedib0t/go-pretty/v6 v6.9.3
 	github.com/lmittmann/tint v1.2.1
 	github.com/muesli/termenv v0.16.0

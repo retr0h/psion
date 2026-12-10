@@ -15,7 +15,7 @@ require (
 	github.com/jedib0t/go-pretty/v6 v6.9.4
 	github.com/lmittmann/tint v1.2.1
 	github.com/muesli/termenv v0.16.0
-	github.com/spf13/afero v1.16.0
+	github.com/spf13/afero v1.16.1
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/pflag v1.1.0
 	github.com/spf13/viper v1.21.0
